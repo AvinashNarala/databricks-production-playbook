@@ -1,0 +1,22 @@
+# Roadmap
+
+Small additions, one at a time, each tied to a real production problem.
+
+## Done
+
+- Metric Views: definition drift, materialization failure modes, worked example with materialized aggregate
+- Deletion Vectors: soft delete vs physical delete, MERGE pattern, purge and vacuum sequence
+- Liquid Clustering: decision guide vs ZORDER and partitioning, migration pattern
+
+## Next
+
+- Delta MERGE performance: when MERGE loses to overwrite, file rewrite behaviour, SLA checklist
+- Unity Catalog: untitled lineage entries, managed vs external table decision table
+- Storage growth: OPTIMIZE and VACUUM discipline, how a table balloons from 35GB thinking to 400GB reality
+- Schema evolution: flattening evolving JSON without a data contract, external table recreate failures
+- Job reliability: timeouts that catch 18 hour runs early, retry and alerting patterns
+- PySpark patterns: skew handling, broadcast decisions, and reading a query plan without guessing
+
+## Suggest a topic
+
+Open an issue with the production problem, what you tried, and what the numbers did. Concrete beats theoretical here.
