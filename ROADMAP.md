@@ -7,10 +7,10 @@ Small additions, one at a time, each tied to a real production problem.
 - Metric Views: definition drift, materialization failure modes, worked example with materialized aggregate
 - Deletion Vectors: soft delete vs physical delete, MERGE pattern, purge and vacuum sequence
 - Liquid Clustering: decision guide vs ZORDER and partitioning, migration pattern
+- Delta MERGE performance: when MERGE loses to overwrite, file rewrite behaviour, SLA checklist, worked SQL
 
 ## Next
 
-- Delta MERGE performance: when MERGE loses to overwrite, file rewrite behaviour, SLA checklist
 - Unity Catalog: untitled lineage entries, managed vs external table decision table
 - Storage growth: OPTIMIZE and VACUUM discipline, how a table balloons from 35GB thinking to 400GB reality
 - Schema evolution: flattening evolving JSON without a data contract, external table recreate failures
