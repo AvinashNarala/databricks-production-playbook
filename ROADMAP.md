@@ -8,10 +8,10 @@ Small additions, one at a time, each tied to a real production problem.
 - Deletion Vectors: soft delete vs physical delete, MERGE pattern, purge and vacuum sequence
 - Liquid Clustering: decision guide vs ZORDER and partitioning, migration pattern
 - Delta MERGE performance: when MERGE loses to overwrite, file rewrite behaviour, SLA checklist, worked SQL
+- Unity Catalog: untitled lineage entries, managed vs external table decision table, worked SQL
 
 ## Next
 
-- Unity Catalog: untitled lineage entries, managed vs external table decision table
 - Storage growth: OPTIMIZE and VACUUM discipline, how a table balloons from 35GB thinking to 400GB reality
 - Schema evolution: flattening evolving JSON without a data contract, external table recreate failures
 - Job reliability: timeouts that catch 18 hour runs early, retry and alerting patterns
