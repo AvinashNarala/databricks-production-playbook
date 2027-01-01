@@ -15,6 +15,7 @@ Every example here uses synthetic table names. Nothing in this repo contains cli
 | Liquid Clustering | A 12 second query became a 4 minute production problem. Files scanned dropped from 312 to 18 after the switch. | [liquid-clustering](liquid-clustering/) |
 | Delta MERGE performance | MERGE silently eating the SLA, and when an overwrite is faster. | [delta-merge](delta-merge/) |
 | Unity Catalog | Untitled lineage entries, and managed vs external table cost decisions. | [unity-catalog](unity-catalog/) |
+| Storage growth | A table thought of as 35GB growing toward 400GB: OPTIMIZE without VACUUM, and retention nobody chose. | [storage-growth](storage-growth/) |
 | Schema evolution | Flattening evolving JSON with no data contract, and external table recreate failures. | [schema-evolution](schema-evolution/) |
 | Job reliability | An 18 hour job run, and designing smarter timeouts. | [job-reliability](job-reliability/) |
 
